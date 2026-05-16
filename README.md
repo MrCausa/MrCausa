@@ -10,7 +10,7 @@
 ```
 
 ### Systems Engineer · Cybersecurity · Cloud AWS · Data Science
-**Universidad de Lima** · Top 10% de la promoción 🏆
+**Universidad de Lima** · Top 10% 🏆
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-iván--palti--flores-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/iván-palti-flores)
 [![Email](https://img.shields.io/badge/Email-ivanpalti25%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ivanpalti25@gmail.com)
